@@ -20,7 +20,7 @@ function CarDealershipPage() {
   const [isDissolving, setIsDissolving] = useState(false)
 
   const { data: carsData, isLoading: carsLoading, error: carsError } = useQuery(
-    trpc.cars.getCarsByCategory.queryOptions(
+    trpc.cars.getObjectsByCatagory.queryOptions(
       { category: selectedCategory },
       {
         enabled: !!selectedCategory,
@@ -29,7 +29,6 @@ function CarDealershipPage() {
     )
   );
 
-  // Fetch models for the selected car
   const { data: modelsData, isLoading: modelsLoading, error: modelsError } = useQuery(
     trpc.cars.getSubItemForItem.queryOptions(
       { carId: selectedCar?.id || 0 },

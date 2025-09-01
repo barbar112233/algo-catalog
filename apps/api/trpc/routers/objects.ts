@@ -15,10 +15,6 @@ const fetchFromMockApi = async (endpoint: string) => {
 };
 
 export const carsRouter = router({
-  getAll: publicProcedure.query(async () => {
-    const carsListing = await fetchFromMockApi('/api/cars-listing');
-    return carsListing;
-  }),
 
   getCategories: publicProcedure
     .output(
@@ -34,7 +30,7 @@ export const carsRouter = router({
       return await fetchFromMockApi('/api/categories');
     }),
 
-  getCarsByCategory: publicProcedure
+  getObjectsByCatagory: publicProcedure
     .input(
       z.object({
         category: z.string(),
