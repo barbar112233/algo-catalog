@@ -1,0 +1,301 @@
+{
+  "/api/catagories": [
+    {
+      "type": "Classification",
+      "displayName": "סיווג מסמך",
+      "result": [
+        { "Triangle": "15667899", "clearanceLevel": "15667895", "PublishProcedure": "15667893" },
+        { "Triangle": "15667898", "clearanceLevel": "15667893", "PublishProcedure": "15667833" }
+      ]
+    },
+    {
+      "type": "Url",
+      "displayName": "קישורים חיצוניים",
+      "result": [{ "url": "https://example.com/doc1" }, { "url": "https://example.com/doc2" }],
+      "pageNumber": 1
+    },
+    {
+      "type": "String",
+      "displayName": "תיאור עמוד 1",
+      "result": [{ "text": "מסמך רפואי המכיל מידע על בדיקות דם" }],
+      "pageNumber": 1
+    },
+    {
+      "type": "String",
+      "displayName": "תיאור עמוד 2",
+      "result": [{ "text": "חשבונית עבור שירותים רפואיים" }],
+      "pageNumber": 2
+    }
+  ],
+  "/api/categories": [
+    {
+      "id": "all",
+      "name": "כל הרכבים",
+      "type": "all"
+    },
+    {
+      "id": "electric",
+      "name": "חשמלי",
+      "type": "fuel"
+    },
+    {
+      "id": "gasoline",
+      "name": "בנזין",
+      "type": "fuel"
+    },
+    {
+      "id": "hybrid",
+      "name": "היברידי",
+      "type": "fuel"
+    },
+    {
+      "id": "automatic",
+      "name": "אוטומטי",
+      "type": "transmission"
+    },
+    {
+      "id": "manual",
+      "name": "ידני",
+      "type": "transmission"
+    }
+  ],
+  "/api/objectsWithModels": [
+    {
+      "type": "Classification",
+      "displayName": "סיווג מסמכים"
+    },
+    {
+      "type": "ErisLinks",
+      "displayName": "קישורים קשורים"
+    },
+    {
+      "type": "Description",
+      "displayName": "תיאור תוכן"
+    }
+  ],
+  "/api/cars-listing": [
+    {
+      "id": 1,
+      "name": "BMW 3 Series",
+      "year": 2023,
+      "price": 45000,
+      "mileage": 12000,
+      "fuel": "Gasoline",
+      "transmission": "Automatic",
+      "category": ["gasoline", "automatic"],
+      "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=400&h=300&fit=crop",
+      "models": [
+        {
+          "title": "BMW 3 Series 2023",
+          "description": "Luxury sedan with premium features",
+          "price": 45000,
+          "mileage": 12000,
+          "location": "New York"
+        },
+        {
+          "title": "BMW 3 Series 2022",
+          "description": "Well-maintained with extended warranty",
+          "price": 42000,
+          "mileage": 18000,
+          "location": "Los Angeles"
+        },
+        {
+          "title": "BMW 3 Series 2023",
+          "description": "Sport package with upgraded interior",
+          "price": 48000,
+          "mileage": 8000,
+          "location": "Chicago"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Mercedes-Benz C-Class",
+      "year": 2022,
+      "price": 52000,
+      "mileage": 18000,
+      "fuel": "Gasoline",
+      "transmission": "Automatic",
+      "category": ["gasoline", "automatic"],
+      "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=400&h=300&fit=crop",
+      "models": [
+        {
+          "title": "Mercedes C-Class 2022",
+          "description": "Elegant design with advanced tech",
+          "price": 52000,
+          "mileage": 18000,
+          "location": "Miami"
+        },
+        {
+          "title": "Mercedes C-Class 2023",
+          "description": "AMG package with performance upgrades",
+          "price": 58000,
+          "mileage": 5000,
+          "location": "Seattle"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Audi A4",
+      "year": 2023,
+      "price": 48000,
+      "mileage": 8000,
+      "fuel": "Gasoline",
+      "transmission": "Automatic",
+      "category": ["gasoline", "automatic"],
+      "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=400&h=300&fit=crop",
+      "models": [
+        {
+          "title": "Audi A4 2023",
+          "description": "Quattro all-wheel drive system",
+          "price": 48000,
+          "mileage": 8000,
+          "location": "Denver"
+        },
+        {
+          "title": "Audi A4 2022",
+          "description": "Premium Plus trim with navigation",
+          "price": 45000,
+          "mileage": 15000,
+          "location": "Austin"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Tesla Model 3",
+      "year": 2023,
+      "price": 55000,
+      "mileage": 5000,
+      "fuel": "Electric",
+      "transmission": "Automatic",
+      "category": ["electric", "automatic"],
+      "image": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=400&h=300&fit=crop",
+      "models": [
+        {
+          "title": "Tesla Model 3 2023",
+          "description": "Long Range with Autopilot",
+          "price": 55000,
+          "mileage": 5000,
+          "location": "San Francisco"
+        },
+        {
+          "title": "Tesla Model 3 2022",
+          "description": "Performance edition with track mode",
+          "price": 52000,
+          "mileage": 12000,
+          "location": "Portland"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Honda Accord",
+      "year": 2022,
+      "price": 32000,
+      "mileage": 25000,
+      "fuel": "Gasoline",
+      "transmission": "Automatic",
+      "category": ["gasoline", "automatic"],
+      "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=400&h=300&fit=crop",
+      "models": [
+        {
+          "title": "Honda Accord 2022",
+          "description": "Reliable sedan with great fuel economy",
+          "price": 32000,
+          "mileage": 25000,
+          "location": "Phoenix"
+        },
+        {
+          "title": "Honda Accord 2023",
+          "description": "Touring trim with leather seats",
+          "price": 35000,
+          "mileage": 18000,
+          "location": "Nashville"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Toyota Camry",
+      "year": 2023,
+      "price": 35000,
+      "mileage": 15000,
+      "fuel": "Hybrid",
+      "transmission": "Automatic",
+      "category": ["hybrid", "automatic"],
+      "image": "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=400&h=300&fit=crop",
+      "models": [
+        {
+          "title": "Toyota Camry 2023",
+          "description": "Hybrid LE with excellent MPG",
+          "price": 35000,
+          "mileage": 15000,
+          "location": "Atlanta"
+        },
+        {
+          "title": "Toyota Camry 2022",
+          "description": "XSE V6 with sport styling",
+          "price": 38000,
+          "mileage": 20000,
+          "location": "Dallas"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Porsche 911",
+      "year": 2023,
+      "price": 125000,
+      "mileage": 3000,
+      "fuel": "Gasoline",
+      "transmission": "Manual",
+      "category": ["gasoline", "manual"],
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=400&h=300&fit=crop",
+      "models": [
+        {
+          "title": "Porsche 911 2023",
+          "description": "Carrera S with premium package",
+          "price": 125000,
+          "mileage": 3000,
+          "location": "Beverly Hills"
+        },
+        {
+          "title": "Porsche 911 2022",
+          "description": "GT3 with track-focused setup",
+          "price": 180000,
+          "mileage": 5000,
+          "location": "Newport Beach"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Ford Mustang",
+      "year": 2022,
+      "price": 42000,
+      "mileage": 20000,
+      "fuel": "Gasoline",
+      "transmission": "Manual",
+      "category": ["gasoline", "manual"],
+      "image": "https://images.unsplash.com/photo-1582639510494-c80b5de9f148?w=400&h=300&fit=crop",
+      "models": [
+        {
+          "title": "Ford Mustang 2022",
+          "description": "GT Premium with performance pack",
+          "price": 42000,
+          "mileage": 20000,
+          "location": "Detroit"
+        },
+        {
+          "title": "Ford Mustang 2023",
+          "description": "Mach 1 with handling package",
+          "price": 48000,
+          "mileage": 12000,
+          "location": "Charlotte"
+        }
+      ]
+    }
+  ]
+}
