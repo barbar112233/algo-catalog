@@ -1,32 +1,4 @@
 {
-  "/api/catagories": [
-    {
-      "type": "Classification",
-      "displayName": "סיווג מסמך",
-      "result": [
-        { "Triangle": "15667899", "clearanceLevel": "15667895", "PublishProcedure": "15667893" },
-        { "Triangle": "15667898", "clearanceLevel": "15667893", "PublishProcedure": "15667833" }
-      ]
-    },
-    {
-      "type": "Url",
-      "displayName": "קישורים חיצוניים",
-      "result": [{ "url": "https://example.com/doc1" }, { "url": "https://example.com/doc2" }],
-      "pageNumber": 1
-    },
-    {
-      "type": "String",
-      "displayName": "תיאור עמוד 1",
-      "result": [{ "text": "מסמך רפואי המכיל מידע על בדיקות דם" }],
-      "pageNumber": 1
-    },
-    {
-      "type": "String",
-      "displayName": "תיאור עמוד 2",
-      "result": [{ "text": "חשבונית עבור שירותים רפואיים" }],
-      "pageNumber": 2
-    }
-  ],
   "/api/categories": [
     {
       "id": "all",

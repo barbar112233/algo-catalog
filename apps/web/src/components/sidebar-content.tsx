@@ -3,6 +3,7 @@ import { Filter } from "lucide-react"
 import { SidebarLink, useSidebar } from "@zohan/ui/components/sidebar"
 import { t } from "../lib/i18n"
 import { trpc } from "../trpc/client"
+import { useQuery } from "@tanstack/react-query"
 
 interface SidebarContentProps {
   selectedCategory: string;
@@ -16,7 +17,8 @@ export const SidebarContent = ({
   const { open } = useSidebar();
   
   // Fetch categories using tRPC
-  const { data: categories = [], isLoading: categoriesLoading } = trpc.cars.getCategories.useQuery();
+  const { data, isLoading: categoriesLoading } = useQuery(trpc.cars.getCategories.queryOptions());
+  const categories = data ?? [];
   
   return (
     <div className="h-full flex flex-col justify-between py-8">

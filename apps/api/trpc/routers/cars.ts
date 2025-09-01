@@ -20,9 +20,19 @@ export const carsRouter = router({
     return carsListing;
   }),
 
-  getCategories: publicProcedure.query(async () => {
-    return await fetchFromMockApi('/api/categories');
-  }),
+  getCategories: publicProcedure
+    .output(
+      z.array(
+        z.object({
+          id: z.string(),
+          name: z.string(),
+          type: z.string(),
+        }),
+      ),
+    )
+    .query(async () => {
+      return await fetchFromMockApi('/api/categories');
+    }),
 
   getCarsByCategory: publicProcedure
     .input(
