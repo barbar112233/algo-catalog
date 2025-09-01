@@ -59,23 +59,26 @@
       "models": [
         {
           "title": "BMW 3 Series 2023",
-          "description": "Luxury sedan with premium features",
-          "price": 45000,
-          "mileage": 12000,
+          "sn": ["Luxury sedan", "premium features", "leather seats"],
+          "res": 45000,
+          "precision": 12000,
+          "recall": 12000,
           "location": "New York"
         },
         {
           "title": "BMW 3 Series 2022",
-          "description": "Well-maintained with extended warranty",
-          "price": 42000,
-          "mileage": 18000,
+          "sn": ["Well-maintained", "extended warranty", "low mileage"],
+          "res": 42000,
+          "precision": 18000,
+          "recall": 18000,
           "location": "Los Angeles"
         },
         {
           "title": "BMW 3 Series 2023",
-          "description": "Sport package with upgraded interior",
-          "price": 48000,
-          "mileage": 8000,
+          "sn": ["Sport package", "upgraded interior", "performance"],
+          "res": 48000,
+          "precision": 8000,
+          "recall": 8000,
           "location": "Chicago"
         }
       ]
@@ -93,16 +96,18 @@
       "models": [
         {
           "title": "Mercedes C-Class 2022",
-          "description": "Elegant design with advanced tech",
-          "price": 52000,
-          "mileage": 18000,
+          "sn": ["Elegant design", "advanced tech", "premium interior"],
+          "res": 52000,
+          "precision": 18000,
+          "recall": 18000,
           "location": "Miami"
         },
         {
           "title": "Mercedes C-Class 2023",
-          "description": "AMG package with performance upgrades",
-          "price": 58000,
-          "mileage": 5000,
+          "sn": ["AMG package", "performance upgrades", "sport mode"],
+          "res": 58000,
+          "precision": 5000,
+          "recall": 5000,
           "location": "Seattle"
         }
       ]
@@ -120,16 +125,18 @@
       "models": [
         {
           "title": "Audi A4 2023",
-          "description": "Quattro all-wheel drive system",
-          "price": 48000,
-          "mileage": 8000,
+          "sn": ["Quattro all-wheel drive", "premium sound", "LED lights"],
+          "res": 48000,
+          "precision": 8000,
+          "recall": 8000,
           "location": "Denver"
         },
         {
           "title": "Audi A4 2022",
-          "description": "Premium Plus trim with navigation",
-          "price": 45000,
-          "mileage": 15000,
+          "sn": ["Premium Plus trim", "navigation system", "leather seats"],
+          "res": 45000,
+          "precision": 15000,
+          "recall": 15000,
           "location": "Austin"
         }
       ]
@@ -147,16 +154,18 @@
       "models": [
         {
           "title": "Tesla Model 3 2023",
-          "description": "Long Range with Autopilot",
-          "price": 55000,
-          "mileage": 5000,
+          "sn": ["Long Range", "Autopilot", "supercharging"],
+          "res": 55000,
+          "precision": 5000,
+          "recall": 5000,
           "location": "San Francisco"
         },
         {
           "title": "Tesla Model 3 2022",
-          "description": "Performance edition with track mode",
-          "price": 52000,
-          "mileage": 12000,
+          "sn": ["Performance edition", "track mode", "ludicrous speed"],
+          "res": 52000,
+          "precision": 12000,
+          "recall": 12000,
           "location": "Portland"
         }
       ]
@@ -174,16 +183,18 @@
       "models": [
         {
           "title": "Honda Accord 2022",
-          "description": "Reliable sedan with great fuel economy",
-          "price": 32000,
-          "mileage": 25000,
+          "sn": ["Reliable sedan", "great fuel economy", "Honda Sensing"],
+          "res": 32000,
+          "precision": 25000,
+          "recall": 25000,
           "location": "Phoenix"
         },
         {
           "title": "Honda Accord 2023",
-          "description": "Touring trim with leather seats",
-          "price": 35000,
-          "mileage": 18000,
+          "sn": ["Touring trim", "leather seats", "premium audio"],
+          "res": 35000,
+          "precision": 18000,
+          "recall": 18000,
           "location": "Nashville"
         }
       ]
@@ -201,16 +212,18 @@
       "models": [
         {
           "title": "Toyota Camry 2023",
-          "description": "Hybrid LE with excellent MPG",
-          "price": 35000,
-          "mileage": 15000,
+          "sn": ["Hybrid LE", "excellent MPG", "Toyota Safety Sense"],
+          "res": 35000,
+          "precision": 15000,
+          "recall": 15000,
           "location": "Atlanta"
         },
         {
           "title": "Toyota Camry 2022",
-          "description": "XSE V6 with sport styling",
-          "price": 38000,
-          "mileage": 20000,
+          "sn": ["XSE V6", "sport styling", "premium interior"],
+          "res": 38000,
+          "precision": 20000,
+          "recall": 20000,
           "location": "Dallas"
         }
       ]
@@ -228,16 +241,18 @@
       "models": [
         {
           "title": "Porsche 911 2023",
-          "description": "Carrera S with premium package",
-          "price": 125000,
-          "mileage": 3000,
+          "sn": ["Carrera S", "premium package", "sport chrono"],
+          "res": 125000,
+          "precision": 3000,
+          "recall": 3000,
           "location": "Beverly Hills"
         },
         {
           "title": "Porsche 911 2022",
-          "description": "GT3 with track-focused setup",
-          "price": 180000,
-          "mileage": 5000,
+          "sn": ["GT3", "track-focused setup", "carbon fiber"],
+          "res": 180000,
+          "precision": 5000,
+          "recall": 5000,
           "location": "Newport Beach"
         }
       ]
@@ -255,16 +270,18 @@
       "models": [
         {
           "title": "Ford Mustang 2022",
-          "description": "GT Premium with performance pack",
-          "price": 42000,
-          "mileage": 20000,
+          "sn": ["GT Premium", "performance pack", "magnetic ride"],
+          "res": 42000,
+          "precision": 20000,
+          "recall": 20000,
           "location": "Detroit"
         },
         {
           "title": "Ford Mustang 2023",
-          "description": "Mach 1 with handling package",
-          "price": 48000,
-          "mileage": 12000,
+          "sn": ["Mach 1", "handling package", "track mode"],
+          "res": 48000,
+          "precision": 12000,
+          "recall": 12000,
           "location": "Charlotte"
         }
       ]

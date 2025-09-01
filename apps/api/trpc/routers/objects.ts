@@ -50,7 +50,7 @@ export const carsRouter = router({
       return carsListing.filter((car: any) => car.category && car.category.includes(input.category));
     }),
 
-  getModelsForCar: publicProcedure
+  getSubItemForItem: publicProcedure
     .input(
       z.object({
         carId: z.number(),
@@ -60,9 +60,10 @@ export const carsRouter = router({
       z.array(
         z.object({
           title: z.string(),
-          description: z.string(),
-          price: z.number(),
-          mileage: z.number(),
+          sn: z.array(z.string()),
+          res: z.number(),
+          precision: z.number(),
+          recall: z.number(),
           location: z.string(),
         }),
       ),

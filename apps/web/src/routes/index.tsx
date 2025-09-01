@@ -7,7 +7,7 @@ import { Card } from "@zohan/ui/components/card"
 import { Badge } from "@zohan/ui/components/badge"
 import { createFileRoute } from '@tanstack/react-router'
 import { Sidebar, SidebarBody } from "@zohan/ui/components/sidebar"
-import { t, tCarName, tFuelType, tTransmissionType, tCarDescription, tLocation } from "../lib/i18n"
+import { t, tCarName, tFuelType, tCarDescription, tLocation } from "../lib/i18n"
 import { trpc } from '@/trpc/client';
 import { SidebarContent } from "../components/sidebar-content"
 import { useQuery } from "@tanstack/react-query"
@@ -31,7 +31,7 @@ function CarDealershipPage() {
 
   // Fetch models for the selected car
   const { data: modelsData, isLoading: modelsLoading, error: modelsError } = useQuery(
-    trpc.cars.getModelsForCar.queryOptions(
+    trpc.cars.getSubItemForItem.queryOptions(
       { carId: selectedCar?.id || 0 },
       { enabled: !!selectedCar?.id }
     )
@@ -171,14 +171,10 @@ function CarDealershipPage() {
                         />
                         <div className="flex-1 min-w-0">
                           <h4 className="font-semibold text-sm mb-1 truncate">{tCarName(car.name)}</h4>
-                          <p className="text-xs text-muted-foreground mb-2 line-clamp-2">
-                            {car.year} • {car.mileage.toLocaleString()} {t('miles')} • {tTransmissionType(car.transmission)}
-                          </p>
                           <div className="flex items-center justify-between">
                             <Badge variant="outline" className="text-xs">
                               {tFuelType(car.fuel)}
                             </Badge>
-                            <span className="font-bold text-primary text-sm">${car.price.toLocaleString()}</span>
                           </div>
                         </div>
                         {selectedCar && selectedCar.id === car.id && (
@@ -204,7 +200,6 @@ function CarDealershipPage() {
                   ) : modelsLoading ? (
                     <div className="text-center py-12">
                       <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-gray-900 mx-auto"></div>
-                      <p className="mt-2 text-sm text-gray-600">Loading listings...</p>
                     </div>
                   ) : modelsError ? (
                     <div className="text-center py-12">
@@ -219,7 +214,7 @@ function CarDealershipPage() {
                     <div className="space-y-4">
                       {models.map((model, index) => (
                         <div
-                          key={`${model.title}-${model.mileage}-${index}`}
+                          key={`${model.title}-${model.precision}-${index}`}
                           className={`p-4 rounded-lg border transition-all duration-300 ${
                             isDissolving ? "opacity-50" : "opacity-100"
                           }`}
@@ -231,14 +226,14 @@ function CarDealershipPage() {
                                 {tLocation(model.location)}
                               </Badge>
                               <h4 className="text-lg font-bold mb-1">{tCarName(model.title)}</h4>
-                              <p className="text-2xl font-bold text-primary">${model.price.toLocaleString()}</p>
+                              <p className="text-2xl font-bold text-primary">${model.res.toLocaleString()}</p>
                             </div>
                           </div>
                           
                           <div className="space-y-3">
                             <div>
                               <h5 className="text-sm font-semibold mb-1">{t('description')}</h5>
-                              <p className="text-sm text-muted-foreground">{tCarDescription(model.description)}</p>
+                              <p className="text-sm text-muted-foreground">{tCarDescription(model.sn.join(', '))}</p>
                             </div>
                             
                             <div>
@@ -246,15 +241,11 @@ function CarDealershipPage() {
                               <div className="grid grid-cols-2 gap-2 text-xs">
                                 <div className="flex items-center gap-2">
                                   <div className="w-2 h-2 bg-primary rounded-full flex-shrink-0" />
-                                  <span>{t('mileage')}: {model.mileage.toLocaleString()} {t('miles')}</span>
+                                  <span>{t('mileage')}: {model.recall.toLocaleString()} {t('miles')}</span>
                                 </div>
                                 <div className="flex items-center gap-2">
                                   <div className="w-2 h-2 bg-primary rounded-full flex-shrink-0" />
                                   <span>{t('location')}: {tLocation(model.location)}</span>
-                                </div>
-                                <div className="flex items-center gap-2">
-                                  <div className="w-2 h-2 bg-primary rounded-full flex-shrink-0" />
-                                  <span>{t('price')}: ${model.price.toLocaleString()}</span>
                                 </div>
                                 <div className="flex items-center gap-2">
                                   <div className="w-2 h-2 bg-primary rounded-full flex-shrink-0" />

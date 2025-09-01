@@ -1,6 +1,6 @@
 import { router } from '../init';
 import { exampleRouter } from './example';
-import { carsRouter } from './cars';
+import { carsRouter } from './objects';
 
 export const appRouter = router({
   example: exampleRouter,
